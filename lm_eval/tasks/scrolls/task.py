@@ -3,7 +3,6 @@ from abc import abstractmethod
 from functools import reduce
 
 import numpy as np
-import transformers.data.metrics.squad_metrics as squad_metrics
 from datasets import Dataset
 from evaluate import load
 from transformers import AutoTokenizer
@@ -11,6 +10,7 @@ from transformers import AutoTokenizer
 from lm_eval.api.instance import Instance
 from lm_eval.api.metrics import mean
 from lm_eval.api.task import ConfigurableTask
+from lm_eval.tasks.qasper.metrics import normalize_answer as normalize_squad_answer
 
 
 _CITATION = """
@@ -316,7 +316,7 @@ class Qasper(_SCROLLSTask):
         doc = _process_doc_prepended_question(doc)
         doc["is_yes_no"] = reduce(
             lambda prev, cur: prev
-            and squad_metrics.normalize_answer(cur) in ["yes", "no"],
+            and normalize_squad_answer(cur) in ["yes", "no"],
             doc["outputs"],
             True,
         )
