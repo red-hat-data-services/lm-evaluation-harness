@@ -124,6 +124,10 @@ datasets==3.6.0 \
     #   evaluate
     #   unitxt
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
+defusedxml==0.7.1 \
+    --hash=sha256:89e609acbe8e5e86698d4428cf8e2d939cc330ef52363f4f5df6061f2dad5f5d
+    # via nltk
+    # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
 dill==0.3.8 \
     --hash=sha256:fe051615805024fdcef1a51d8121e5a72c0a0e76c2ec25386b20c834e7f436ab
     # via
@@ -360,8 +364,7 @@ networkx==3.6.1 \
     # via torch
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
 nltk==3.10.4 \
-    --hash=sha256:44679f4e9220abfd496d2c8cdb22f8425ccbe557604f9aa5cacb1c44003dabc1 \
-    --hash=sha256:769ba5413f265b7d3e87cd163cc28efa01e29eeef8bb6080bc907949d9fcfb51
+    --hash=sha256:74c02db72199b1034f48ec33fc44883c2b8ac5be8b281fda47b248f6a07decb9
     # via
     #   lm-eval (pyproject.toml)
     #   rouge-score
