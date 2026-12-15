@@ -227,6 +227,7 @@ huggingface-hub==2.4.0 \
     #   accelerate
     #   datasets
     #   evaluate
+    #   kernels
     #   peft
     #   tokenizers
     #   transformers
@@ -299,6 +300,11 @@ jsonschema==4.26.0 \
 jsonschema-specifications==2025.9.1 \
     --hash=sha256:9d8028875a3f27bb37766f07f9e63b2d6ec1a0ad4987b93b1eb111b75f0271d9
     # via jsonschema
+    # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
+kernels==0.19.1 \
+    --hash=sha256:3fa82f3eaf256f1a77f0b4a3331e730a92d009babd6b1aff5cbc981206de9d6f \
+    --hash=sha256:a574863df989b092be93edd7985edf5291ce569d2ac8c75a5d0c003498b964ca
+    # via transformers
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
 kiwisolver==1.5.1 \
     --hash=sha256:5ca7393fdecc494bc2d731dffb69abadad714f52242937809a135d2f9a4719c6 \
@@ -467,6 +473,7 @@ packaging==26.3 \
     #   evaluate
     #   huggingface-hub
     #   ibm-watsonx-ai
+    #   kernels
     #   matplotlib
     #   peft
     #   transformers
@@ -584,6 +591,7 @@ pyyaml==6.0.3 \
     #   accelerate
     #   datasets
     #   huggingface-hub
+    #   kernels
     #   peft
     #   transformers
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
@@ -729,6 +737,10 @@ tokenizers==0.23.3 \
     --hash=sha256:85c52205bee9573df0b1f5beb260c80055b1f1ac59e3327427b4c614d2d33509
     # via transformers
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
+tomlkit==0.15.3 \
+    --hash=sha256:aebcd9636039b5092afdaa7f69b044f2720d7d399e3f0825e4e6595ae35b574f
+    # via kernels
+    # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
 torch==2.13.0 \
     --hash=sha256:36b2cbbe086c1c65fda0c568d7f929a29c513fe44302f30cdf3756a92c0480b7 \
     --hash=sha256:4506b290da6bff31c80778bf6e3fb36ec152f9e603e35bd109ad1ad60dbc404e
@@ -755,8 +767,8 @@ tqdm-multiprocess==0.0.11 \
     --hash=sha256:b75c4ae9d31952cb71c320afb423ba3fb7bf4ad1bb46b563bece0c37e9a9241c
     # via lm-eval (pyproject.toml)
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/
-transformers==5.22.2 \
-    --hash=sha256:8fdabe4fded452d15f0847387693f38fad7c1c3182a69dddcc4a8e4358dc01dd
+transformers==5.25.1 \
+    --hash=sha256:d67ef01571cdb016cb0af28175f4a470fc26434404b607ccd935fb30b73b78d7
     # via
     #   lm-eval (pyproject.toml)
     #   bert-score
