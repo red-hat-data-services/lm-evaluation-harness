@@ -2,7 +2,7 @@
 # Stage 1 Base builder image with common tooling
 ###############################################################
 
-FROM registry.redhat.io/ubi9/python-312:latest@sha256:2555bda33c1cc13eeaa909bb4433909dd28d4ea6b9011775ac93a1c4784c0c4c AS builder
+FROM registry.redhat.io/ubi9/python-312:latest@sha256:631b66ddd62cd44f1fe80a647eb3f1ce6207acb040c33db0b2c153890d834c1f AS builder
 USER root
 
 ENV TORCH_VERSION=2.6.0
