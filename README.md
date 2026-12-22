@@ -1,5 +1,7 @@
 # Language Model Evaluation Harness
 
+<!-- Temporary RHSM content-access build smoke test; do not merge. -->
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10256836.svg)](https://doi.org/10.5281/zenodo.10256836)
 
 ---
